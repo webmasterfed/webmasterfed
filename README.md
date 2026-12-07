@@ -1,35 +1,25 @@
-### Hi, I'm Fiodar 👋
+<img src="assets/header.svg" width="100%" alt="Fiodar Klimovich, Generative AI & Python Engineer">
 
-AI Engineer Intern at **Imedia Group** · CS student (Generative AI) at **PJATK**, Warsaw.
-I build LLM applications in Python: RAG pipelines, AI agents and the backends around them.
+**AI Engineer Intern at Imedia Group** · CS student (Generative AI) at PJATK, Warsaw<br>
+I build LLM agents, RAG systems that cite their sources, and the backends that run them.
 
-### 🛠 Projects
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-0f766e?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-0f766e?style=flat-square&logo=langchain&logoColor=white) ![Langflow](https://img.shields.io/badge/Langflow-0f766e?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-0f766e?style=flat-square&logo=ollama&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-0f766e?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-0f766e?style=flat-square&logo=pytorch&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-0f766e?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-0f766e?style=flat-square)
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[PDF Insight](https://github.com/webmasterfed/pdf-insight)** · [demo](https://webmasterfed.github.io/pdf-insight/) | Turns a PDF into a summary and validated JSON | React, TypeScript, Gemini, Zod, Postgres |
-| **[Document RAG Assistant](https://github.com/webmasterfed/document-rag-assistant)** | Upload PDFs and get grounded answers with precise citations; framework-free RAG | Python, ChromaDB, custom chunking |
-| **[Crypto Sentinel](https://github.com/webmasterfed/crypto-sentinel-python)** | Real-time ETH price monitoring as containerized microservices | Python, Docker, CI/CD, Prometheus, Grafana |
-| **AI Documentation Platform** · private | Records a browser workflow and writes the docs; the agent checks and fixes its own output | FastAPI, LangGraph, Supabase, Chrome extension |
-| **Tree Health & Fall Risk Detection** · team | Detects tree disease and fall hazards from images; I led the model optimization | PyTorch, YOLO, OpenCV |
-| **RAG pipeline** · Imedia, current | Retrieval and vector search, with benchmarked answer quality | Python, FastAPI, Langflow |
+![Python](https://img.shields.io/badge/Python-0f766e?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-0f766e?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-0f766e?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f766e?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-0f766e?style=flat-square&logo=redis&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0f766e?style=flat-square&logo=pytest&logoColor=white) ![React](https://img.shields.io/badge/React-0f766e?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-0f766e?style=flat-square&logo=typescript&logoColor=white)
 
-### 🧰 Stack
+![Docker](https://img.shields.io/badge/Docker-0f766e?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-0f766e?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0f766e?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-0f766e?style=flat-square&logo=linux&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?logo=qdrant&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
+### Work · Imedia Group
+- **Multilingual FAQ chatbot**: a reranker took answer accuracy from **69% to 92%**, with replies **under 2 s**. `Qdrant` `e5 embeddings` `MiniLM` `FastAPI`
+- **FAQ management platform**: deployed to the company server with health checks, automated backups and CI. `Django` `Docker` `GitHub Actions`
+- **AI video editor**: turns plain-language requests into editing operations through tool calling. `OpenAI`
 
-### 📫 Contact
+### Projects
+- **[Document RAG Assistant](https://github.com/webmasterfed/document-rag-assistant)**: answers questions about PDFs with exact citations, no RAG framework, custom chunking. `Python` `ChromaDB`
+- **[PDF Insight](https://github.com/webmasterfed/pdf-insight)** ([demo](LINK_TO_DEMO)): any PDF to a summary and schema-validated JSON. `React` `TypeScript` `Gemini`
+- **[Aegis](https://github.com/webmasterfed/bhl-2026-localhostdeployers)** (hackathon, team of 4): offline AI agent that catches malicious file changes and reverts them on approval, **10/10** attack scenarios caught. `Ollama` `MCP`
+- **Crypto Sentinel**: real-time ETH monitoring as containerized microservices. `Docker` `Grafana`
+- **AI Documentation Platform** (private): records a browser workflow, writes the docs, fixes its own output. `LangGraph` `Supabase`
+- **Tree Health Detection** (team): tree disease and fall-risk detection from images, I led model optimization. `PyTorch` `YOLO`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fiodarklimovich/)
+[LinkedIn](https://linkedin.com/in/fiodarklimovich) · klimovichf@gmail.com
